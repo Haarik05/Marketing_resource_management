@@ -1,0 +1,500 @@
+{
+  "expenses": [
+    {
+      "id": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "vendorName": "HubSpot, Inc.",
+      "accountCategory": "Martech",
+      "department": "Marketing",
+      "description": "",
+      "renewalStatus": "Active",
+      "keepRemoveDecision": "Keep",
+      "contractEndDate": "2026-12-31"
+    },
+    {
+      "id": "db671baa-c899-4b50-965e-57f32a94b413",
+      "vendorName": "Validity",
+      "accountCategory": "SalesTech",
+      "department": "Marketing",
+      "description": "",
+      "renewalStatus": "Active",
+      "keepRemoveDecision": "Remove",
+      "contractEndDate": "2026-11-30"
+    },
+    {
+      "id": "895956a1-4895-419e-9b93-3e198275c95e",
+      "vendorName": "Zoominfo",
+      "accountCategory": "SalesTech",
+      "department": "Marketing",
+      "description": "Zoominfo",
+      "renewalStatus": "Active",
+      "keepRemoveDecision": "Keep",
+      "contractEndDate": "2026-12-31",
+      "autoRenewal": false
+    },
+    {
+      "id": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "vendorName": "Hockey Stack",
+      "accountCategory": "Martech",
+      "department": "Marketing",
+      "description": "",
+      "renewalStatus": "Active",
+      "keepRemoveDecision": "Keep",
+      "contractEndDate": "2026-03-31"
+    },
+    {
+      "id": "f53e43c4-f69b-46f5-a8aa-b7cea9550b6d",
+      "vendorName": "SR Pro",
+      "accountCategory": "Contractors",
+      "department": "Marketing",
+      "description": "",
+      "renewalStatus": "Active",
+      "keepRemoveDecision": "Remove",
+      "contractEndDate": "2026-03-31",
+      "autoRenewal": false
+    }
+  ],
+  "ledger": [
+    {
+      "id": "ebed0583-4f3d-42bf-bda7-dc161459a559",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-01-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "ba59984b-3bef-4be6-84d8-4ae86d1b93f8",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-02-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "55cb4830-2bd4-46d0-8072-39c127628c0c",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-03-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "faf47fdf-c082-410a-b0d8-ff5eea06cc4d",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-04-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "4bbf22ef-1af6-4344-aa4a-1aac6464e4e9",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-05-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "411ee413-c255-4c79-996a-a276d5405c2b",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-06-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "7ac1983b-11ea-4ced-8fd8-4085af365b15",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-07-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "e6cc69c2-3da6-45a3-88fc-ce6209d30e71",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-08-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "5b895cc8-1910-4618-a29e-a5b719fa9838",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-09-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "f5007a85-49ed-477d-b22f-aa91628258fb",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-10-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "402acead-d326-4a22-9e4f-0ab313909533",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-11-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "ec28aa9c-7636-4e6c-9be0-f201ae4a2a70",
+      "expenseId": "1e2fad61-814a-4b66-9ce5-55bb93d464dc",
+      "date": "2026-12-01",
+      "amount": 7606.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "d7464903-43e5-40b6-b953-e621babbabd7",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2025-12-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "bef8697d-56ac-4775-9d8e-4fa5339c1ba0",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-01-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "37cdca23-a226-4dcb-a31d-d3f477626fc7",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-02-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "73943c42-72c3-4476-9fb3-2b6a3d569045",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-03-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "18f2ced6-4d04-40c9-8722-f36d7f9e4a1f",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-04-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "56f7d2aa-7179-453d-a04c-7ec5214e00e6",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-05-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "b07ac85f-c1ec-46bf-b875-b7b357f5400a",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-06-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "3746a6ac-7892-4ac7-90ac-465a57ecb555",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-07-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "f0d0d59b-4111-4cd7-ba37-958e2d9a2713",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-08-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "43238922-fde3-4622-b8c5-7cf675b98415",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-09-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "2cec5c4c-2674-46c2-90d1-219607a7fb5b",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-10-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "b066534f-7679-41d9-9c41-7b32751d79cf",
+      "expenseId": "db671baa-c899-4b50-965e-57f32a94b413",
+      "date": "2026-11-01",
+      "amount": 228.66666666666666,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "99df4bc9-35c2-49da-a3ad-295fc41a1b4c",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-01-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "aa6dccbc-27a0-421a-b181-e1843cf069fa",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-02-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "054bfb21-4f2f-4a0d-8fa8-46a70db30706",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-03-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "4d2eebf2-b580-4d0b-a18a-21bdeec955c2",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-04-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "5e8bc013-dce0-4aea-941f-a21354964ce1",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-05-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "cd2ad9d4-c526-4227-b0fd-3d02e3bfdb81",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-06-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "2364e899-9223-4642-b856-3f1b2e6e6913",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-07-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "50b17060-5be0-4b6d-b27c-bba6dfcbed42",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-08-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "af439d7c-d9c3-46e1-8027-75e4d498bbc2",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-09-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "321ecda4-656d-4c24-a33a-051e8f0557dc",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-10-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "4be96c65-b4af-46c4-8fd3-cbb842ef59e1",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-11-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "aa628225-2f6b-4c12-8866-1b89c0ab64ad",
+      "expenseId": "895956a1-4895-419e-9b93-3e198275c95e",
+      "date": "2026-12-01",
+      "amount": 3381.75,
+      "scenario": "Actuals"
+    },
+    {
+      "id": "631ef9e4-a017-4ca7-a2fb-e43d10801f3d",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2026-04-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "08bcbf44-0abd-418f-9a8f-9174dc6ed0e4",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2026-05-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "044c2ed3-ba1d-4a9d-9017-f894dc31c2f8",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2026-06-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "4ec63e70-661a-42f9-886b-6efe39053cab",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2026-07-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "9f8b5945-0b31-45f0-b2ff-fe0c507653e4",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2026-08-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "3b43fcfb-64db-4e99-a518-00b8d38efa16",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2026-09-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "e1942e49-853e-4e56-879b-c1a77284d5c1",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2026-10-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "ab9dc20e-8e1b-45e5-9d49-fb7d8672d28b",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2026-11-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "4ff42ae7-a345-4701-b102-b8fd648658c7",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2026-12-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "91cdb630-430b-4313-94e4-2e6f68621c65",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2027-01-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "691783d9-14ce-4f99-8479-2e42daeee3ad",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2027-02-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "ad4dfb20-193c-47cf-9e0a-cfad6b583dc8",
+      "expenseId": "bc4c3631-3287-4a16-84fd-da0a271490a4",
+      "date": "2027-03-01",
+      "amount": 2083.3333333333335,
+      "scenario": "Committed"
+    },
+    {
+      "id": "7afafb49-4d62-4cb8-afb3-7d42fc5fc9d9",
+      "expenseId": "f53e43c4-f69b-46f5-a8aa-b7cea9550b6d",
+      "date": "2026-01-01",
+      "amount": 5000,
+      "scenario": "Committed"
+    },
+    {
+      "id": "49ed6e37-4759-42ac-822a-f926808a299d",
+      "expenseId": "f53e43c4-f69b-46f5-a8aa-b7cea9550b6d",
+      "date": "2026-02-01",
+      "amount": 5000,
+      "scenario": "Committed"
+    },
+    {
+      "id": "120d83dd-7203-4ad8-98cc-e9518f460c78",
+      "expenseId": "f53e43c4-f69b-46f5-a8aa-b7cea9550b6d",
+      "date": "2026-03-01",
+      "amount": 5000,
+      "scenario": "Committed"
+    }
+  ],
+  "transfers": [],
+  "users": [],
+  "settings": {
+    "totalBudget": 500000,
+    "departmentBudgets": {
+      "Marketing": 500000
+    }
+  },
+  "metadata": {
+    "departments": [
+      "Marketing"
+    ],
+    "categories": [
+      "Martech",
+      "SalesTech",
+      "Ads",
+      "Events",
+      "Contractors"
+    ]
+  },
+  "auditLogs": [
+    {
+      "id": "4m349e2sp",
+      "timestamp": "2025-12-15T06:15:04.939Z",
+      "user": "System",
+      "action": "UPDATE_EXPENSE",
+      "details": "Updated expense f53e43c4-f69b-46f5-a8aa-b7cea9550b6d"
+    },
+    {
+      "id": "ryropwpgn",
+      "timestamp": "2025-12-15T06:12:36.854Z",
+      "user": "System",
+      "action": "CREATE_EXPENSE",
+      "details": "Created expense for SR Pro"
+    },
+    {
+      "id": "85knhslxc",
+      "timestamp": "2025-12-15T06:11:32.351Z",
+      "user": "System",
+      "action": "CREATE_EXPENSE",
+      "details": "Created expense for Hockey Stack"
+    },
+    {
+      "id": "7tll7k4v4",
+      "timestamp": "2025-12-15T06:10:39.773Z",
+      "user": "System",
+      "action": "UPDATE_EXPENSE",
+      "details": "Updated expense 895956a1-4895-419e-9b93-3e198275c95e"
+    },
+    {
+      "id": "ujsixqt52",
+      "timestamp": "2025-12-15T06:10:00.080Z",
+      "user": "System",
+      "action": "UPDATE_EXPENSE",
+      "details": "Updated expense 895956a1-4895-419e-9b93-3e198275c95e"
+    },
+    {
+      "id": "fnw4tsl5k",
+      "timestamp": "2025-12-15T06:09:14.367Z",
+      "user": "System",
+      "action": "CREATE_EXPENSE",
+      "details": "Created expense for Zoominfo"
+    },
+    {
+      "id": "0kt9gca2p",
+      "timestamp": "2025-12-15T05:28:56.212Z",
+      "user": "System",
+      "action": "CREATE_EXPENSE",
+      "details": "Created expense for Validity"
+    },
+    {
+      "id": "6riozmnyu",
+      "timestamp": "2025-12-15T03:47:52.829Z",
+      "user": "System",
+      "action": "CREATE_EXPENSE",
+      "details": "Created expense for HubSpot, Inc."
+    },
+    {
+      "id": "erkrx9hsr",
+      "timestamp": "2025-12-14T17:32:06.238Z",
+      "user": "System",
+      "action": "CREATE_EXPENSE",
+      "details": "Created expense for HubSpot, Inc."
+    }
+  ]
+}

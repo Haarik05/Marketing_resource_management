@@ -1,0 +1,64 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// Table A: Expense_Master (Entities)
+model ExpenseMaster {
+  id                String   @id @default(uuid())
+  vendorName        String
+  accountCategory   String   // e.g., Advertising
+  department        String   // e.g., Demand Gen
+  description       String
+  
+  // Lifecycle Columns
+  renewalStatus     String   @default("Active") // Active, At Risk, Churned, Renewed
+  keepRemoveDecision String  @default("Keep")   // Keep, Watchlist, Remove
+  justificationNote String?  // Required if on Watchlist
+  contractEndDate   DateTime?
+  
+  // Vendor Metadata
+  csmName           String?
+  csmEmail          String?
+  supportEmail      String?
+  contractPdf       String?  // Path to file
+
+  transactions      FinancialLedger[]
+}
+
+// Table B: Financial_Ledger (Transactions)
+model FinancialLedger {
+  id                String   @id @default(uuid())
+  expenseId         String
+  expense           ExpenseMaster @relation(fields: [expenseId], references: [id])
+  
+  date              DateTime // Month Ending
+  amount            Float
+  scenario          String   // Budget_Fixed, Actuals, Committed
+  
+  createdAt         DateTime @default(now())
+}
+
+// Table C: Budget_Transfers (Audit Trail)
+model BudgetTransfer {
+  id                String   @id @default(uuid())
+  date              DateTime
+  fromDepartment    String
+  toDepartment      String
+  amount            Float
+  reason            String
+  authorizedBy      String   // User Email
+}
+
+// Table D: User_Directory (Security)
+model UserDirectory {
+  id                String   @id @default(uuid())
+  userEmail         String   @unique
+  role              String   // Admin, Viewer
+  status            String   // Pending, Active
+  departmentAccess  String?  // Comma separated or specific dept
+}
